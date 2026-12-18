@@ -75,9 +75,10 @@ German text or the Latin name of the dog). It also skipped the parts about where
 comes from (etymology), because they are full of Latin, Greek or Arabic words. We checked the
 results and decided ourselves which parts to keep.
 
-The rest of the cleaning is done in tools.py (load_data): it removes numbers, punctuation and
+The rest of the cleaning is done in tools.py (load_data): it removes footnotes, numbers and
 line breaks, cuts the texts into 100-character pieces, drops pieces that are too short and
-duplicates, and saves everything to data/pieces.csv.
+duplicates, and saves everything to data/pieces.csv. Punctuation and spaces stay in the pieces,
+but letter_frequencies() skips them, because it counts only letters.
 
 Problem we noticed: the German and the Portuguese books use old spelling (daß instead of dass,
 annos instead of anos, theatro instead of teatro). We kept it, but the model may be worse on
