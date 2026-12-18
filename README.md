@@ -3,9 +3,9 @@
 Final project · Introduction to Python and Machine Learning · Team 6 · Topic 5
 
 ## Team and roles
-- **Mikołaj** – data collection and cleaning, `tools.py` (`letter_frequencies`, `load_data`)
+- **Mikołaj** – data collection and cleaning, `tools.py` (`letter_frequencies`, `load_data`) deployment on Streamlit Cloud
 - **Maksym** – charts, chi-square test and scikit-learn models in `app.py`
-- **Maciej** – Keras network (`keras_part.ipynb`), deployment on Streamlit Cloud
+- **Maciej** – Keras network (`keras_part.ipynb`) 
 
 Everybody reviews and can explain every part of the code.
 
